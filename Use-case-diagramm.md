@@ -59,3 +59,6 @@
 
 ### - Полный вариант схемы:
 <img width="861" alt="image" src="https://user-images.githubusercontent.com/43150028/161445573-e22ff1f9-326e-4d8c-9cf1-2d18c8f98b2a.png">
+
+
+Схема формата drawio - https://drive.google.com/file/d/1Ns8ZkQqZpdok8QKHfhdoduPL8hIdgv0A/view?usp=sharing
